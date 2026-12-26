@@ -53,6 +53,8 @@ Puede demorar cerca de un minuto en generar la animación. Los arbolitos 1 y 3 n
 <details>
 <summary>🛠️ ¿Te sale un error?</summary>
 
+- **`No module named 'pygame'` (o `matplotlib`):** falta instalar las librerías. Ejecuta `python -m pip install -r requirements.txt`. Si pygame no se instala, prueba con `python -m pip install pygame-ce`, que funciona con el mismo código.
+- **Instalaste las librerías y sigue diciendo `No module named ...`:** probablemente tu editor usa otro Python. Ejecuta el arbolito desde la misma terminal donde instalaste, con `python arbolito_3_pygame.py`. Si usas un entorno virtual (`.venv`) en Windows, instala con `.\.venv\Scripts\python.exe -m pip install -r requirements.txt` y ejecuta con `.\.venv\Scripts\python.exe arbolito_3_pygame.py`.
 - **`python` no se reconoce:** prueba con `python3` (Mac y Linux) o `py` (Windows).
 - **`pip` no se reconoce:** usa `python -m pip install -r requirements.txt`.
 - **`No module named 'tkinter'` en el arbolito 1:** en Ubuntu o Debian, instala `sudo apt install python3-tk`. En Mac con Homebrew, `brew install python-tk`.
